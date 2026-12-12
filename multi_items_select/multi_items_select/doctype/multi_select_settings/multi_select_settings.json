@@ -1,6 +1,5 @@
 {
  "actions": [],
- "allow_rename": 1,
  "creation": "2022-10-10 16:11:30.125099",
  "doctype": "DocType",
  "editable_grid": 1,
@@ -15,6 +14,7 @@
   "mis_config_section",
   "disable_original_add_multi",
   "enable_qrcodebarcode_direct_scanner_button",
+  "disable_custom_price_insert_ability",
   "column_break_xmf9i",
   "dialog_open_and_collapse_keyboard_shortcut_key",
   "wide_dialog_enable_on_screen_size",
@@ -245,12 +245,18 @@
    "fieldname": "price_list_from_customer",
    "fieldtype": "Check",
    "label": "Price List from Customer"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable_custom_price_insert_ability",
+   "fieldtype": "Check",
+   "label": "Disable Custom Price Insert Ability"
   }
  ],
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2024-12-01 08:50:06.480236",
+ "modified": "2026-12-12 10:52:13.422554",
  "modified_by": "Administrator",
  "module": "Multi Items Select",
  "name": "Multi Select Settings",
@@ -267,6 +273,7 @@
    "write": 1
   }
  ],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []
