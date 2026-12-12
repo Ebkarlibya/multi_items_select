@@ -99,6 +99,7 @@ export default (item_code, warehouse) => {
                             fieldtype: "Int",
                             label: "Custom Insert Rate",
                             default: selected_item.price_list_rate,
+                            read_only: MISApp.settings.disable_custom_price_insert_ability
                         },
                     ]
                     : []),
